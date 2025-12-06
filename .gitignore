@@ -1,0 +1,4 @@
+.env
+vendor/
+/public/images/products/*
+!/public/images/products/.gitkeep
